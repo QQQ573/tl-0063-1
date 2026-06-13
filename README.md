@@ -80,19 +80,11 @@ npm run preview
 
 ### 部署步骤
 
-1. 先执行生产构建：
-
 ```bash
-npm run build
+docker compose up --build -d
 ```
 
-2. 启动 Nginx 容器：
-
-```bash
-docker-compose up -d
-```
-
-3. 访问 http://localhost:8080 查看应用。
+访问 http://localhost:8080 查看应用。
 
 ### 常用命令
 
